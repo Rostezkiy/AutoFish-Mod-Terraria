@@ -4,3 +4,5 @@ Since all fishing logic in Terraria is handled by the player's client, this mod 
 
 Nexus mods: https://www.nexusmods.com/terraria/mods/165
 
+Newer version is maintained by Inidar: https://discord.com/channels/1467363973526716572/1467363975523209480/1490184114651922512
+
